@@ -1,0 +1,30 @@
+body{
+        background-color:#111;
+        color:#eee;
+    }
+    .navbar-dark .navbar-link .navbar-nav{
+        color:#ddd;
+    }
+    .navbar-dark .navbar-link .navbar-nav:hover{
+        color:#fff;
+    }
+    .carousel-inner img{
+        height:450px;
+        object-fit:cover;
+        filter: brightness(80%);
+    }
+    .card{
+        color:#fff;
+        border:1px solid #111;
+        background-color:#1b1b1b;
+    }
+    .card-img-top{
+        height:200px;
+        object-fit:cover;
+    }
+    .gallery-image{
+        width:100%;
+        height:200px;
+        object-fit:cover;
+        border-radius:10px;
+    }
